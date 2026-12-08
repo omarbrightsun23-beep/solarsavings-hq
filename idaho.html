@@ -125,12 +125,28 @@
                 <a href="/#benchmarks" class="hover:text-purple-400 transition-colors">State Benchmarks</a>
                 <a href="/#faq" class="hover:text-purple-400 transition-colors">FAQ</a>
                 <a href="/sitemap" class="hover:text-purple-400 transition-colors">All 50 States</a>
+                <a href="/contact-us" class="hover:text-purple-400 transition-colors">Contact</a>
             </nav>
             <div class="flex items-center gap-3">
                 <a href="#quotes" class="btn-age-purple px-4 py-2 text-xs font-bold uppercase tracking-wider rounded-xl cursor-pointer">
                     Get 3 Free Quotes
                 </a>
             </div>
+            <button id="navToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden p-2 rounded-lg text-slate-200 hover:bg-slate-800 transition">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" class="w-6 h-6"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+            </button>
+        </div>
+    
+        <div id="mobileNav" class="hidden md:hidden border-t border-slate-800 bg-[#090d16] px-4 py-2">
+            <nav class="flex flex-col text-sm font-medium text-slate-200">
+                <a href="/" class="py-3 border-b border-slate-800">Home</a>
+                <a href="/#calculator" class="py-3 border-b border-slate-800">Calculator</a>
+                <a href="/#benchmarks" class="py-3 border-b border-slate-800">State Benchmarks</a>
+                <a href="/sitemap" class="py-3 border-b border-slate-800">All 50 States</a>
+                <a href="/solar-panel-cost-2026" class="py-3 border-b border-slate-800">Solar Panel Cost 2026</a>
+                <a href="/solar-payback-period-by-electricity-rate" class="py-3 border-b border-slate-800">Payback Period Guide</a>
+                <a href="/contact-us" class="py-3">Contact</a>
+            </nav>
         </div>
     </header>
 
@@ -868,5 +884,18 @@
   }
 })();
 </script>
+
+    <script>
+      (function () {
+        var btn = document.getElementById('navToggle');
+        var drawer = document.getElementById('mobileNav');
+        if (btn && drawer) {
+          btn.addEventListener('click', function () {
+            var nowHidden = drawer.classList.toggle('hidden');
+            btn.setAttribute('aria-expanded', String(!nowHidden));
+          });
+        }
+      })();
+    </script>
 </body>
 </html>
